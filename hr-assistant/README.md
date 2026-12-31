@@ -143,7 +143,7 @@ If the embedding model cannot be loaded, it falls back to keyword search, which 
 - Test with new questions written without looking at the code.
 - Answer a main rule together with its exception.
 
-**AI use:** ## Use of AI Assistance
+**AI use:**
 
 I used Claude (an AI assistant by Anthropic) during this project for:
 

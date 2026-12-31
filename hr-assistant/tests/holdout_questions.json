@@ -1,0 +1,64 @@
+[
+ {
+  "question": "How long is bereavement leave?",
+  "section": "4.6",
+  "must_include": [
+   "4"
+  ]
+ },
+ {
+  "question": "Which day must everyone come to the office?",
+  "section": "5.1",
+  "must_include": [
+   "thursday"
+  ]
+ },
+ {
+  "question": "What percentage of basic salary goes to provident fund?",
+  "section": "17.3",
+  "must_include": [
+   "12"
+  ]
+ },
+ {
+  "question": "Within how many hours should I report a stolen laptop?",
+  "section": "9.3",
+  "must_include": [
+   "12"
+  ]
+ },
+ {
+  "question": "How much does a replacement ID card cost?",
+  "section": "19.1",
+  "must_include": [
+   "500"
+  ]
+ },
+ {
+  "question": "How many days of leave for my own wedding?",
+  "section": "4.7",
+  "must_include": [
+   "7"
+  ]
+ },
+ {
+  "question": "Is there a sabbatical policy?",
+  "section": null,
+  "must_include": []
+ },
+ {
+  "question": "Does the company sponsor an MBA abroad?",
+  "section": null,
+  "must_include": []
+ },
+ {
+  "question": "Can I get a salary advance?",
+  "section": null,
+  "must_include": []
+ },
+ {
+  "question": "Is there a shuttle from the airport?",
+  "section": null,
+  "must_include": []
+ }
+]

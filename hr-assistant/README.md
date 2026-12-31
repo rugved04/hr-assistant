@@ -143,14 +143,12 @@ If the embedding model cannot be loaded, it falls back to keyword search, which 
 - Test with new questions written without looking at the code.
 - Answer a main rule together with its exception.
 
-**AI use:** -I used Claude to understand the structure of the project i.e. How should I proceed with project. 
-            -Used it to get the initial code so that I can get the idea of the code.
-            -Then I tested the code and tried to find the errors by using custom test questions.
-            -It helped me to generate random test-set to check the accuracy.
-            -Final code review.
-            -For proof-reading the readme and research file.
+**AI use:** ## Use of AI Assistance
 
-- studying RAG and chunking from a video and making my own notes
-- choosing the approach: chunking, embeddings and hybrid search, kept simple
-- questioning the hand-written fixes, which led to adding the model step
-- running the evaluation on my laptop with llama3.2 and trying my own questions
+I used Claude (an AI assistant by Anthropic) during this project for:
+
+- **Project planning:** understanding the project structure and how to proceed
+- **Initial code:** generating a starting version of the code to understand the approach
+- **Test data:** generating a random test set to check accuracy
+- **Code review:** a final review of the code
+- **Documentation:** proofreading the README and research file
